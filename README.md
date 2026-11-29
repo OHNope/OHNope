@@ -30,11 +30,22 @@ I am a core contributor to [isctCompanion](https://github.com/isct-companion) an
   - [feat\: add PCB editing interface tools](https://github.com/mixelpixx/KiCAD-MCP-Server/pull/311)
 - **WAVM** · [1 merged PR](https://github.com/search?q=repo%3Atrcrsired%2FWAVM+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
   - [libunwind adjustments](https://github.com/trcrsired/WAVM/pull/17)
-- **isctCompanion** · [40 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+- **isctCompanion** · [42 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+  - [Release IsctCompanion 1\.4\.1](https://github.com/isct-companion/isct-companion/pull/135)
+  - [Localize announcements and polish timetable and LMS layouts](https://github.com/isct-companion/isct-companion/pull/132)
   - [Land the sync policy\, pub narrowing\, CI reuse and timetable\/Today work](https://github.com/isct-companion/isct-companion/pull/131)
-  - [Coordinate in\-app notices and announcements across all shells](https://github.com/isct-companion/isct-companion/pull/127)
-  - [Add second temporary important announcement for iOS multi\-item test](https://github.com/isct-companion/Isct-Data/pull/37)
 <!-- contributions:end -->
+
+## Issue reports
+
+<!-- issue-reports:start -->
+- **KiCad (GitLab)** · [Allegro importer\: constraint sets are imported as netclasses but never assigned to nets\; board minimums and zone settings stay at KiCad defaults](https://gitlab.com/kicad/code/kicad/-/work_items/25654) · Fix committed
+- **KiCad (GitLab)** · [kicad\-cli pcb import\: netclasses and other project settings created by the importer are lost \(no \.kicad\_pro is written\)](https://gitlab.com/kicad/code/kicad/-/work_items/25715) · Confirmed
+- **KiCad (GitLab)** · [Specctra DSN export erases a filled copper zone with a full\-outline window](https://gitlab.com/kicad/code/kicad/-/work_items/26178) · Open
+- **openEMS** · [Python\: ports can no longer be recreated on a geometry loaded with ReadFromXML](https://github.com/thliebig/openEMS/issues/234) · Completed
+- **KiBot** · [\[Feature\]\[KiCad 10\] Schematic with a multi\-point graphic polyline fails to load\: \"Wrong number of attributes for polyline\"](https://github.com/INTI-CMNB/KiBot/issues/959) · Completed
+- **gerber2ems** · [Port impedance \/ S\-parameters are normalized to the extracted line impedance but converted back with the configured \`impedance\`](https://github.com/antmicro/gerber2ems/issues/38) · Open
+<!-- issue-reports:end -->
 
 ## Tools
 
