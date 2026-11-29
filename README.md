@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&color=0:1f6feb,100:6e40c9&text=OHNope&fontColor=ffffff&fontSize=56&fontAlignY=38">
-  <img alt="OHNope" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&color=0:0969da,100:8250df&text=OHNope&fontColor=ffffff&fontSize=56&fontAlignY=38">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&color=0:1f6feb%2C100:6e40c9&text=OHNope&fontColor=ffffff&fontSize=56&fontAlignY=38">
+  <img alt="OHNope" src="https://capsule-render.vercel.app/api?type=waving&height=180&section=header&color=0:0969da%2C100:8250df&text=OHNope&fontColor=ffffff&fontSize=56&fontAlignY=38">
 </picture>
 
 <picture>
@@ -92,8 +92,8 @@ I am a core contributor to [isctCompanion](https://github.com/isct-companion) an
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:1f6feb,100:6e40c9&text=&reversal=true&fontColor=ffffff">
-  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0969da,100:8250df&text=&reversal=true&fontColor=ffffff">
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:1f6feb%2C100:6e40c9&text=&reversal=true&fontColor=ffffff">
+  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0969da%2C100:8250df&text=&reversal=true&fontColor=ffffff">
 </picture>
 
 </div>
