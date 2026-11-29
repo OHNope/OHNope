@@ -1,0 +1,64 @@
+name: Update profile visuals
+
+on:
+  schedule:
+    - cron: "43 1 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/profile-visuals.yml
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: profile-contributions
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Generate summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@7022eb6bd48de38b092f54110a8ff8185f2ac4a1 # v0.13.0
+        with:
+          UTC_OFFSET: 0
+          AUTO_PUSH: false
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Update displayed cards
+        run: |
+          for theme in github github_dark; do
+            for card in 1-repos-per-language 2-most-commit-language 3-stats 4-productive-time; do
+              path="profile-summary-card-output/$theme/$card.svg"
+              if [ ! -s "$path" ]; then
+                echo "Missing profile card: $path" >&2
+                exit 1
+              fi
+              git add -- "$path"
+            done
+          done
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update profile summary cards'
+          git push
+
+  snake:
+    runs-on: ubuntu-latest
+    concurrency:
+      group: profile-snake
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: JamesIves/github-pages-deploy-action@fa24774553152dd7873cd16ebd8d959b010c5445 # v4
+        with:
+          branch: output
+          folder: dist

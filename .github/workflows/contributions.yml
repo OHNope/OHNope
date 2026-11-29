@@ -1,0 +1,37 @@
+name: Update open-source contributions
+
+on:
+  schedule:
+    - cron: "23 5 * * 1"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/contributions.yml
+      - .github/scripts/update-contributions.py
+
+concurrency:
+  group: profile-contributions
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Update README
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 .github/scripts/update-contributions.py
+      - name: Commit contribution changes
+        run: |
+          if git diff --quiet -- README.md; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'Update upstream pull requests'
+          git push
