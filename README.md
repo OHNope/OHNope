@@ -30,10 +30,10 @@ I am a core contributor to [isctCompanion](https://github.com/isct-companion) an
   - [feat\: add PCB editing interface tools](https://github.com/mixelpixx/KiCAD-MCP-Server/pull/311)
 - **WAVM** · [1 merged PR](https://github.com/search?q=repo%3Atrcrsired%2FWAVM+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
   - [libunwind adjustments](https://github.com/trcrsired/WAVM/pull/17)
-- **isctCompanion** · [42 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+- **isctCompanion** · [44 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+  - [Publish redrawn campus interiors](https://github.com/isct-companion/Isct-Data/pull/39)
+  - [Publish campus map room locations from floor photos](https://github.com/isct-companion/Isct-Data/pull/38)
   - [Release IsctCompanion 1\.4\.1](https://github.com/isct-companion/isct-companion/pull/135)
-  - [Localize announcements and polish timetable and LMS layouts](https://github.com/isct-companion/isct-companion/pull/132)
-  - [Land the sync policy\, pub narrowing\, CI reuse and timetable\/Today work](https://github.com/isct-companion/isct-companion/pull/131)
 <!-- contributions:end -->
 
 ## Issue reports
