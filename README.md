@@ -18,7 +18,8 @@ I am a core contributor to [isctCompanion](https://github.com/isct-companion) an
 ## Merged pull requests
 
 <!-- contributions:start -->
-- **LLVM** · [1 merged PR](https://github.com/search?q=repo%3Allvm%2Fllvm-project+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+- **LLVM** · [2 merged PRs](https://github.com/search?q=repo%3Allvm%2Fllvm-project+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+  - [\[Clang\]\[OpenMP\] Fix crash with enum omp\_interop\_t](https://github.com/llvm/llvm-project/pull/213687)
   - [\[Clang\]\[OpenMP\] Skip Sema actions for invalid assumption clauses](https://github.com/llvm/llvm-project/pull/212822)
 - **Wry** · [3 merged PRs](https://github.com/search?q=repo%3Atauri-apps%2Fwry+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
   - [fix\(windows\)\: update the parent of reparented child WebViews](https://github.com/tauri-apps/wry/pull/1951)
@@ -30,17 +31,16 @@ I am a core contributor to [isctCompanion](https://github.com/isct-companion) an
   - [feat\: add PCB editing interface tools](https://github.com/mixelpixx/KiCAD-MCP-Server/pull/311)
 - **WAVM** · [1 merged PR](https://github.com/search?q=repo%3Atrcrsired%2FWAVM+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
   - [libunwind adjustments](https://github.com/trcrsired/WAVM/pull/17)
-- **isctCompanion** · [44 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
-  - [Publish redrawn campus interiors](https://github.com/isct-companion/Isct-Data/pull/39)
-  - [Publish campus map room locations from floor photos](https://github.com/isct-companion/Isct-Data/pull/38)
-  - [Release IsctCompanion 1\.4\.1](https://github.com/isct-companion/isct-companion/pull/135)
+- **isctCompanion** · [51 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+  - [Release IsctCompanion 1\.4\.2](https://github.com/isct-companion/isct-companion/pull/159)
+  - [Integrate assignment history\, exam lookup\, LMS content\, map amenities and CI retention](https://github.com/isct-companion/isct-companion/pull/158)
+  - [Update the four floors of Konodai Hippocrates Hall](https://github.com/isct-companion/Isct-Data/pull/42)
 <!-- contributions:end -->
 
 ## Issue reports
 
 <!-- issue-reports:start -->
 - **KiCad (GitLab)** · [Allegro importer\: constraint sets are imported as netclasses but never assigned to nets\; board minimums and zone settings stay at KiCad defaults](https://gitlab.com/kicad/code/kicad/-/work_items/25654) · Fix committed
-- **KiCad (GitLab)** · [kicad\-cli pcb import\: netclasses and other project settings created by the importer are lost \(no \.kicad\_pro is written\)](https://gitlab.com/kicad/code/kicad/-/work_items/25715) · Confirmed
 - **KiCad (GitLab)** · [Specctra DSN export erases a filled copper zone with a full\-outline window](https://gitlab.com/kicad/code/kicad/-/work_items/26178) · Open
 - **openEMS** · [Python\: ports can no longer be recreated on a geometry loaded with ReadFromXML](https://github.com/thliebig/openEMS/issues/234) · Completed
 - **KiBot** · [\[Feature\]\[KiCad 10\] Schematic with a multi\-point graphic polyline fails to load\: \"Wrong number of attributes for polyline\"](https://github.com/INTI-CMNB/KiBot/issues/959) · Completed
