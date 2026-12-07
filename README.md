@@ -41,6 +41,7 @@ I am a core contributor to [isctCompanion](https://github.com/isct-companion) an
 
 <!-- issue-reports:start -->
 - **KiCad (GitLab)** · [Allegro importer\: constraint sets are imported as netclasses but never assigned to nets\; board minimums and zone settings stay at KiCad defaults](https://gitlab.com/kicad/code/kicad/-/work_items/25654) · Fix committed
+- **KiCad (GitLab)** · [Specctra DSN export omits hole clearance for a round NPTH in an equal\-width and height oval pad](https://gitlab.com/kicad/code/kicad/-/work_items/26226) · Open
 - **KiCad (GitLab)** · [Specctra DSN export erases a filled copper zone with a full\-outline window](https://gitlab.com/kicad/code/kicad/-/work_items/26178) · Open
 - **openEMS** · [Python\: ports can no longer be recreated on a geometry loaded with ReadFromXML](https://github.com/thliebig/openEMS/issues/234) · Completed
 - **KiBot** · [\[Feature\]\[KiCad 10\] Schematic with a multi\-point graphic polyline fails to load\: \"Wrong number of attributes for polyline\"](https://github.com/INTI-CMNB/KiBot/issues/959) · Completed
