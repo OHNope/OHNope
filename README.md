@@ -31,17 +31,16 @@ I am a core contributor to [isctCompanion](https://github.com/isct-companion) an
   - [feat\: add PCB editing interface tools](https://github.com/mixelpixx/KiCAD-MCP-Server/pull/311)
 - **WAVM** · [1 merged PR](https://github.com/search?q=repo%3Atrcrsired%2FWAVM+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
   - [libunwind adjustments](https://github.com/trcrsired/WAVM/pull/17)
-- **isctCompanion** · [51 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
-  - [Release IsctCompanion 1\.4\.2](https://github.com/isct-companion/isct-companion/pull/159)
-  - [Integrate assignment history\, exam lookup\, LMS content\, map amenities and CI retention](https://github.com/isct-companion/isct-companion/pull/158)
-  - [Update the four floors of Konodai Hippocrates Hall](https://github.com/isct-companion/Isct-Data/pull/42)
+- **isctCompanion** · [54 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+  - [Combine one\-owner rules for Core and design\, assignment swipe fixes\, and the Intel openconnect install](https://github.com/isct-companion/isct-companion/pull/187)
+  - [Host Windows school views on WebView2\; re\-select a site to open its start page](https://github.com/isct-companion/isct-companion/pull/180)
+  - [Combine seven branches\: isctcomp\.app reads\, VPN idle rule and Intel build\, school foreground owner](https://github.com/isct-companion/isct-companion/pull/179)
 <!-- contributions:end -->
 
 ## Issue reports
 
 <!-- issue-reports:start -->
 - **KiCad (GitLab)** · [Allegro importer\: constraint sets are imported as netclasses but never assigned to nets\; board minimums and zone settings stay at KiCad defaults](https://gitlab.com/kicad/code/kicad/-/work_items/25654) · Fix committed
-- **KiCad (GitLab)** · [Specctra DSN export omits hole clearance for a round NPTH in an equal\-width and height oval pad](https://gitlab.com/kicad/code/kicad/-/work_items/26226) · Open
 - **KiCad (GitLab)** · [Specctra DSN export erases a filled copper zone with a full\-outline window](https://gitlab.com/kicad/code/kicad/-/work_items/26178) · Open
 - **openEMS** · [Python\: ports can no longer be recreated on a geometry loaded with ReadFromXML](https://github.com/thliebig/openEMS/issues/234) · Completed
 - **KiBot** · [\[Feature\]\[KiCad 10\] Schematic with a multi\-point graphic polyline fails to load\: \"Wrong number of attributes for polyline\"](https://github.com/INTI-CMNB/KiBot/issues/959) · Completed
