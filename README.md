@@ -31,10 +31,10 @@ I am a core contributor to [isctCompanion](https://github.com/isct-companion) an
   - [feat\: add PCB editing interface tools](https://github.com/mixelpixx/KiCAD-MCP-Server/pull/311)
 - **WAVM** · [1 merged PR](https://github.com/search?q=repo%3Atrcrsired%2FWAVM+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
   - [libunwind adjustments](https://github.com/trcrsired/WAVM/pull/17)
-- **isctCompanion** · [54 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
-  - [Combine one\-owner rules for Core and design\, assignment swipe fixes\, and the Intel openconnect install](https://github.com/isct-companion/isct-companion/pull/187)
-  - [Host Windows school views on WebView2\; re\-select a site to open its start page](https://github.com/isct-companion/isct-companion/pull/180)
-  - [Combine seven branches\: isctcomp\.app reads\, VPN idle rule and Intel build\, school foreground owner](https://github.com/isct-companion/isct-companion/pull/179)
+- **isctCompanion** · [58 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+  - [Release IsctCompanion 1\.4\.3](https://github.com/isct-companion/isct-companion/pull/203)
+  - [Combine the pending branches\: campus Wi\-Fi\, phone printing\, Today\'s new items and timetable performance](https://github.com/isct-companion/isct-companion/pull/201)
+  - [Use one coded failure shape\, save Windows downloads where chosen\, and tidy slotledger](https://github.com/isct-companion/isct-companion/pull/197)
 <!-- contributions:end -->
 
 ## Issue reports
