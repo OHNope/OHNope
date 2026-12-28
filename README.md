@@ -31,10 +31,10 @@ I am a core contributor to [isctCompanion](https://github.com/isct-companion) an
   - [feat\: add PCB editing interface tools](https://github.com/mixelpixx/KiCAD-MCP-Server/pull/311)
 - **WAVM** · [1 merged PR](https://github.com/search?q=repo%3Atrcrsired%2FWAVM+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
   - [libunwind adjustments](https://github.com/trcrsired/WAVM/pull/17)
-- **isctCompanion** · [58 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+- **isctCompanion** · [59 merged PRs](https://github.com/search?q=org%3Aisct-companion+is%3Apr+is%3Amerged+is%3Apublic+author%3AOHNope&type=pullrequests)
+  - [Plan courses by their own quarters\, stop left hand\-in uploads\, and tend the App Store listing](https://github.com/isct-companion/isct-companion/pull/208)
   - [Release IsctCompanion 1\.4\.3](https://github.com/isct-companion/isct-companion/pull/203)
   - [Combine the pending branches\: campus Wi\-Fi\, phone printing\, Today\'s new items and timetable performance](https://github.com/isct-companion/isct-companion/pull/201)
-  - [Use one coded failure shape\, save Windows downloads where chosen\, and tidy slotledger](https://github.com/isct-companion/isct-companion/pull/197)
 <!-- contributions:end -->
 
 ## Issue reports
